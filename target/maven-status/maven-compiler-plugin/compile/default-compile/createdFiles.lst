@@ -1,0 +1,12 @@
+com/example/customersupportchatbot/controller/HealthController.class
+com/example/customersupportchatbot/model/GeminiResponse$Candidate.class
+com/example/customersupportchatbot/model/ChatResponse.class
+com/example/customersupportchatbot/model/GeminiRequest.class
+com/example/customersupportchatbot/controller/ChatbotController.class
+com/example/customersupportchatbot/model/GeminiRequest$Content.class
+com/example/customersupportchatbot/model/ChatRequest.class
+com/example/customersupportchatbot/model/GeminiRequest$Part.class
+com/example/customersupportchatbot/service/GeminiAIService.class
+com/example/customersupportchatbot/model/GeminiResponse$Content.class
+com/example/customersupportchatbot/model/GeminiResponse$Part.class
+com/example/customersupportchatbot/model/GeminiResponse.class
