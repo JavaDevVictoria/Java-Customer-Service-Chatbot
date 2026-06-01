@@ -1,8 +1,0 @@
-/home/project/csc/src/main/java/com/example/customersupportchatbot/CustomerSupportChatbotApplication.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/controller/ChatbotController.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/controller/HealthController.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/model/ChatRequest.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/model/ChatResponse.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/model/GeminiRequest.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/model/GeminiResponse.java
-/home/project/csc/src/main/java/com/example/customersupportchatbot/service/GeminiAIService.java
